@@ -5,7 +5,8 @@ pipeline {
 
         stage('Git Checkout') {
             steps {
-                echo 'Checking out code from GitHub'
+                echo 'Downloading code from GitHub'
+                checkout scm
             }
         }
 
